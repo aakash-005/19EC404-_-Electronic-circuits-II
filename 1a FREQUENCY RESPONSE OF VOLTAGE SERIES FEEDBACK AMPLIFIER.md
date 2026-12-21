@@ -13,10 +13,12 @@
 <img width="617" height="393" alt="image" src="https://github.com/user-attachments/assets/77ad03ce-ee9e-4a7e-950b-eeaad0aaa300" />
 
 ## Tabulation
-
+<<img width="1035" height="1599" alt="WhatsApp Image 2026-12-21 at 4 25 04 PM" src="https://github.com/user-attachments/assets/313389ae-deed-4e29-ba86-0836e32cdf85" />
+>
 
 ## Graph
-
+<<img width="1200" height="1600" alt="WhatsApp Image 2026-12-21 at 4 24 31 PM" src="https://github.com/user-attachments/assets/72c851cd-1559-4d52-a9c0-008eb2e94963" />
+>
 
 ## Sample images 
 
